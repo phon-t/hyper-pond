@@ -113,17 +113,17 @@ export async function buildTerrainAndRocks(scene) {
   const range = (lo, hi) => lo + rand() * (hi - lo);
 
   const [bedDiff, bedNor, bedRough, groundDiff, groundNor, groundRough, rockDiff, rockNor, rockRough, rock07, rock09] = await Promise.all([
-    loadPBRMap(`${import.meta.env.BASE_URL}assets/riverbed/diff.jpg', true),
-    loadPBRMap(`${import.meta.env.BASE_URL}assets/riverbed/nor.jpg'),
-    loadPBRMap(`${import.meta.env.BASE_URL}assets/riverbed/rough.jpg'),
-    loadPBRMap(`${import.meta.env.BASE_URL}assets/forest_ground/diff.jpg', true),
-    loadPBRMap(`${import.meta.env.BASE_URL}assets/forest_ground/nor.jpg'),
-    loadPBRMap(`${import.meta.env.BASE_URL}assets/forest_ground/rough.jpg'),
-    loadPBRMap(`${import.meta.env.BASE_URL}assets/mossy_rock/diff.jpg', true),
-    loadPBRMap(`${import.meta.env.BASE_URL}assets/mossy_rock/nor.jpg'),
-    loadPBRMap(`${import.meta.env.BASE_URL}assets/mossy_rock/rough.jpg'),
-    gltfLoader.loadAsync(`${import.meta.env.BASE_URL}assets/rock_07/rock_07.gltf'),
-    gltfLoader.loadAsync(`${import.meta.env.BASE_URL}assets/rock_09/rock_09.gltf'),
+    loadPBRMap(`${import.meta.env.BASE_URL}assets/riverbed/diff.jpg`, true),
+    loadPBRMap(`${import.meta.env.BASE_URL}assets/riverbed/nor.jpg`),
+    loadPBRMap(`${import.meta.env.BASE_URL}assets/riverbed/rough.jpg`),
+    loadPBRMap(`${import.meta.env.BASE_URL}assets/forest_ground/diff.jpg`, true),
+    loadPBRMap(`${import.meta.env.BASE_URL}assets/forest_ground/nor.jpg`),
+    loadPBRMap(`${import.meta.env.BASE_URL}assets/forest_ground/rough.jpg`),
+    loadPBRMap(`${import.meta.env.BASE_URL}assets/mossy_rock/diff.jpg`, true),
+    loadPBRMap(`${import.meta.env.BASE_URL}assets/mossy_rock/nor.jpg`),
+    loadPBRMap(`${import.meta.env.BASE_URL}assets/mossy_rock/rough.jpg`),
+    gltfLoader.loadAsync(`${import.meta.env.BASE_URL}assets/rock_07/rock_07.gltf`),
+    gltfLoader.loadAsync(`${import.meta.env.BASE_URL}assets/rock_09/rock_09.gltf`),
   ]);
 
   // High-density pond basin & rolling woodland floor using REAL photographed PBR maps
