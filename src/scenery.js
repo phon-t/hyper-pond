@@ -423,17 +423,17 @@ export async function buildScenery(scene, breezeUniform, sunDirUniform) {
 
   // Load REAL CC0 1k Poly Haven PBR bark, wood, rock, plus REAL scanned fern, moss & woodland shrub GLTFs!
   const [barkDiff, barkNor, barkRough, woodDiff, woodNor, woodRough, stoneDiff, stoneNor, fernGltf, mossGltf, sorrelGltf] = await Promise.all([
-    loadPBR(`${import.meta.env.BASE_URL}assets/bark/diff.jpg', true, 1, 3),
-    loadPBR(`${import.meta.env.BASE_URL}assets/bark/nor.jpg', false, 1, 3),
-    loadPBR(`${import.meta.env.BASE_URL}assets/bark/rough.jpg', false, 1, 3),
-    loadPBR(`${import.meta.env.BASE_URL}assets/wood/diff.jpg', true, 1, 1),
-    loadPBR(`${import.meta.env.BASE_URL}assets/wood/nor.jpg', false, 1, 1),
-    loadPBR(`${import.meta.env.BASE_URL}assets/wood/rough.jpg', false, 1, 1),
-    loadPBR(`${import.meta.env.BASE_URL}assets/mossy_rock/diff.jpg', true, 1, 1),
-    loadPBR(`${import.meta.env.BASE_URL}assets/mossy_rock/nor.jpg', false, 1, 1),
-    gltfLoader.loadAsync(`${import.meta.env.BASE_URL}assets/fern_02/fern_02.gltf'),
-    gltfLoader.loadAsync(`${import.meta.env.BASE_URL}assets/moss_01/moss_01.gltf'),
-    gltfLoader.loadAsync(`${import.meta.env.BASE_URL}assets/shrub_sorrel_01/shrub_sorrel_01.gltf'),
+    loadPBR(`${import.meta.env.BASE_URL}assets/bark/diff.jpg`, true, 1, 3),
+    loadPBR(`${import.meta.env.BASE_URL}assets/bark/nor.jpg`, false, 1, 3),
+    loadPBR(`${import.meta.env.BASE_URL}assets/bark/rough.jpg`, false, 1, 3),
+    loadPBR(`${import.meta.env.BASE_URL}assets/wood/diff.jpg`, true, 1, 1),
+    loadPBR(`${import.meta.env.BASE_URL}assets/wood/nor.jpg`, false, 1, 1),
+    loadPBR(`${import.meta.env.BASE_URL}assets/wood/rough.jpg`, false, 1, 1),
+    loadPBR(`${import.meta.env.BASE_URL}assets/mossy_rock/diff.jpg`, true, 1, 1),
+    loadPBR(`${import.meta.env.BASE_URL}assets/mossy_rock/nor.jpg`, false, 1, 1),
+    gltfLoader.loadAsync(`${import.meta.env.BASE_URL}assets/fern_02/fern_02.gltf`),
+    gltfLoader.loadAsync(`${import.meta.env.BASE_URL}assets/moss_01/moss_01.gltf`),
+    gltfLoader.loadAsync(`${import.meta.env.BASE_URL}assets/shrub_sorrel_01/shrub_sorrel_01.gltf`),
   ]);
 
   const barkMat = new THREE.MeshStandardMaterial({
