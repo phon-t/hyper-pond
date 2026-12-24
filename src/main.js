@@ -87,7 +87,7 @@ async function init() {
   pmrem.compileEquirectangularShader();
 
   const [hdrTex, , scenery] = await Promise.all([
-    new RGBELoader().loadAsync(`${import.meta.env.BASE_URL}assets/autumn_forest_04_1k.hdr').catch(() => null),
+    new RGBELoader().loadAsync(`${import.meta.env.BASE_URL}assets/autumn_forest_04_1k.hdr`).catch(() => null),
     buildTerrainAndRocks(scene),
     buildScenery(scene, breeze, sky.uniforms.sunDir),
   ]);
